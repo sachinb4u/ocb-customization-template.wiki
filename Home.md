@@ -6,7 +6,9 @@ Follow below links to complete the coding lab
 2. [OCB Eclipse Workspace Setup](https://github.com/sachinb4u/ocb-customization-template/wiki/OCB-Eclipse-Workspace-Setup)
 3. [Getting OCB Release in Workspace](https://github.com/sachinb4u/ocb-customization-template/wiki/Getting-OCB-Release)
 4. [OCB Connectivity Check](https://github.com/sachinb4u/ocb-customization-template/wiki/OCB-Connectivity-Check)
-4. Develop ForexRate service
-5. Run ForexRate Service
-6. Write Integration Test
-7. Export and Deploy Service as WAR, Executable JAR, Docker Image
+5. Create ForexRate API project
+6. Create ForexRate Provider project
+7. Run ForexRate Service
+8. Create ForexRate Integration Test project
+9. Export ForexRate service as WAR / Executable JAR
+10. Build ForexRate Docker Image and run Docker container
