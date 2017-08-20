@@ -6,7 +6,7 @@
     * Go to `Window > Preferences > Bndtools > Workspace Template`
     * In Github Repositories, Add Repository with below details
         * Repository Name : `sachinb4u/ocb-customization-template` 
-        * Branch : `ocb-sp04`
+        * Branch : `master`
     * Apply and close preferences
 
 4. Create new OCB Workspace
@@ -17,5 +17,5 @@
     * Select All and click Finish
 
 5. After successful workspace creation, you should see below things in your workspace
-    * cnf project in Package Explorer view
-    * Local, Release, Templates, OCB Build, OCB Release, OCB Custom repositories in Repositories view
+    * `cnf` project in Package Explorer view
+    * `Build, Release, OCB Release, Dependencies` repositories in Repositories view
