@@ -1,4 +1,4 @@
-1. Create RESTful Service project from OCB Templates
+1. Create RESTful Service project from OCB Templates - Refer [page](https://github.com/sachinb4u/ocb-customization-template/wiki/Creating-Simple-RESTful-Service)
 
 2. Create new FxRate to store ForexRate. Refer [sample FxRate bean here](https://gist.github.com/sachinb4u/a5edfe88ae473efad3dab842cee5a112)
 
