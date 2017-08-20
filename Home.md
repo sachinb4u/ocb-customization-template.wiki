@@ -7,6 +7,7 @@ Follow below links to complete the coding lab
 3. [Getting OCB Release in Workspace](https://github.com/sachinb4u/ocb-customization-template/wiki/Getting-OCB-Release)
 4. [OCB Connectivity Check](https://github.com/sachinb4u/ocb-customization-template/wiki/OCB-Connectivity-Check)
 5. [Create ForexRate API Project](https://github.com/sachinb4u/ocb-customization-template/wiki/Create-ForexRate-API-project)
+6. [Create Simple RESTful Service](https://github.com/sachinb4u/ocb-customization-template/wiki/Creating-Simple-RESTful-Service)
 6. Create ForexRate Provider project
 7. Run ForexRate Service
 8. Create ForexRate Integration Test project
