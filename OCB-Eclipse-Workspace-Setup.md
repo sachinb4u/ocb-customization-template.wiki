@@ -18,4 +18,5 @@
 
 5. After successful workspace creation, you should see below things in your workspace
     * `cnf` project in Package Explorer view
+    * `services-run` project containing bndrun files providing OCB services
     * `Build, Release, OCB Release, Dependencies` repositories in Repositories view
