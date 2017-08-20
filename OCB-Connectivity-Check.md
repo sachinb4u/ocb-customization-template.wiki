@@ -1,6 +1,6 @@
 ## Check OCB Database connectivity check
 
-1. We have setup OCB database for you, we need to check the connectivity for everyone
+1. Prerequisite for this step is that you already got OCB `platform-web.war` and you copied bundles and `.cfg`, `keyfile.properies` files  as per the instructions.
 
 2. Go to `services-run` project, open `persistence.bndrun` file
 
@@ -10,5 +10,6 @@
 
 4. If Database connectivity is successful, you should get successful log statement as shwon below
     * _Application context successfully refreshed (OsgiBundleXmlApplicationContext(bundle=com.sap.banking.persistence ..._
+    * _INFO: bundle://14.0:1_configPersistence login successful_
 
-5. Persistence bundle create Datasource, if successful then you can now connecto OCB database using other services as well.
+5. After successfully completing this, you can connect to OCB and run/export OCB services locally
