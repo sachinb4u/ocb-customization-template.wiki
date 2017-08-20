@@ -10,7 +10,7 @@
   * Verification - Open command and run `java -version` to see if it's configured properly.
 
 ### 2. Eclipse IDE Setup
-   * If you are using windows OS, then you can download pre-configured eclipse IDE zip from [this link](http://todo)
+   * If you are using windows OS, then you can download pre-configured eclipse IDE zip from [this link](https://mdocs.sap.com/mcm/public/v1/open?shr=6TncSddcvA_JPhmtv238rmd4lyuI7MZia7_LOFoZ_A4)
    * Copy and unzip it to location `~/ocb/softwares`
    * Eclipse should be available in `~/ocb/softwares/eclipse-java-oxygen-win`
    * Open eclipse.exe and select workspace to `~/ocb/workspace`
