@@ -29,3 +29,7 @@
 >  * Go to eclipse marketplace and install below plugins
 >     * [Bndtools 3.4.0 REL](https://marketplace.eclipse.org/content/docker-editor?mpc=true&mpc_state=)
 >     * [Docker Editor 1.0.0](https://marketplace.eclipse.org/content/docker-editor?mpc=true&mpc_state=)
+
+### 4. Apache Tomcat
+* Download [Tomcat](http://mirrors.gigenet.com/apache/tomcat/tomcat-8/v8.5.20/bin/apache-tomcat-8.5.20.zip)
+* Unzip and copy Database drivers from `cnf/db-drivers` to Tomcat lib directory
