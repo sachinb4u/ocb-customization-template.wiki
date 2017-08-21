@@ -1,0 +1,9 @@
+1. Let's see how we can write unit tests for ForexServiceImpl in `com.digital.banking.forex.rest` project
+
+2. There is already ExampleTest class created, you can rename it to `ForexServiceImplTest`
+
+3. Let's add new testcase `testAddFx`. Write a unit test to test `add(FxRate)` call on `ForexServiceImpl`
+
+4. Here is the [sample junit testcase](https://gist.github.com/sachinb4u/cffa498630e77686f717fb36463f90a8) written 
+
+5, You need to add below build dependencies to `com.digital.banking.forex.rest` project by updating `bnd.bnd`
