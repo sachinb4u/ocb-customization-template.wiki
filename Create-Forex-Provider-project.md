@@ -12,11 +12,15 @@ Create ForexRate Provider project
 
 4. Let's impement the Forex business logic to provide the business layer for forex
 
-5. Rename the `ExampleImpl` class with `ForexRateServiceImpl` 
+5. Rename the `ExampleImpl` class with `ForexBOImpl` 
 
 6. Open `bnd.bnd` file and switch to `Build` view and add `com.digital.banking.forex.api` as build dependency
 
-6. Now implement the `Service` interface in `ForexServiceImpl`
+7. You can move `FxRate` bean from `com.digital.banking.forex.rest` project to `com.digital.banking.forex.api` project's `com.digital.banking.forex.api.beans` package. 
+
+8. After this, you need to give `com.digital.banking.forex.api` build dependency to `com.digital.banking.forex.rest` same way in #6
+
+6. Now implement the `Service` interface in `ForexBOImpl`
 
 7. Provide the implementation for the method. You can refer sample implementation at [this link](http://todo-gist-url). Give type T as FxRate and K as String, on error clicl implement all unimplemented methods.
 
