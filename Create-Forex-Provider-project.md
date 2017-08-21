@@ -2,9 +2,9 @@ Create ForexRate Provider project
 
 1. Go to `File > New > Bnd OSGi Project`. This will show dialog to select Project Template
 
-2. Select Provider project, click next. Give project name as `com.digital.banking.forexrate.provider` (any name ending preferably '.provider'), click next and Finish.
+2. Select Provider project, click next. Give project name as `com.digital.banking.forex.provider` (any name ending preferably '.provider'), click next and Finish.
 
-3. This would create project `com.digital.banking.forexrate.provider` in your workspace.
+3. This would create project `com.digital.banking.forex.provider` in your workspace.
 
 4. Project contains below resources:
     * Spring xmls
