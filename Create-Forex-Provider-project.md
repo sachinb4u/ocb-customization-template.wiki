@@ -14,9 +14,9 @@ Create ForexRate Provider project
 
 5. Rename the `ExampleImpl` class with `ForexRateServiceImpl` 
 
-6. Open bnd.bnd Build view and add com.digital.banking.forexrate.api as build dependency.
+6. Open `bnd.bnd` file and switch to `Build` view and add `com.digital.banking.forex.api` as build dependency
 
-6. Now implement the ResourceService interface in ForexRateServiceImpl
+6. Now implement the `Service` interface in `ForexServiceImpl`
 
 7. Provide the implementation for the method. You can refer sample implementation at [this link](http://todo-gist-url). Give type T as FxRate and K as String, on error clicl implement all unimplemented methods.
 
