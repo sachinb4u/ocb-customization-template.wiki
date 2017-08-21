@@ -13,7 +13,7 @@
 
 3. Run a service using `java -jar forex-service.jar`
 
-4. Check if service is available on [http://localhost:8080/services/forexes](http://localhost:8080/services/forexes)
+4. Check if service is available on [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes)
 
 ## Deploy Forex Service as WAR
 
@@ -29,5 +29,5 @@
 
 6. Now run the tomcat server.
 
-7. Check if forex.war is deployed successfully and verify if service is available on [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes) 
+7. Check if forex.war is deployed successfully and verify if service is available on [http://localhost:8080/services/forexes](http://localhost:8080/services/forexes) 
 
