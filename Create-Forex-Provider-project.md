@@ -22,11 +22,26 @@ Create ForexRate Provider project
 
 6. Now implement the `Service` interface in `ForexBOImpl`
 
-7. Provide the implementation for the method. You can refer sample implementation at [this link](http://todo-gist-url). Give type T as FxRate and K as String, on error clicl implement all unimplemented methods.
+7. Provide the implementation for the method. Give type T as `FxRate` and K as `String` and implement all unimplemented methods. You can refer sample implementation at [this link](http://todo-gist-url). 
 
-8. PRovide the working implementation of the ResourceService API
+8. Provide the working implementation of the Service API
 
-9. Now open launch.bndrun from the `com.digital.banking.forexrate.provider` project. In `Run Requirements` view add com.digital.banking.forexrate.provider project. Click on Resolve, it will take some time and will show all the required runtime bundles, click Finish
+9. //TODO Camel integration demo
+
+10. Expose OSGi service for Service interface which can be used by `com.digital.banking.forex.rest project`
+```java
+	<osgi:service ref="forexBOImpl" interface="com.digital.banking.forex.provider.ForexBOImpl">
+		<osgi:interfaces>
+			<value>com.digital.banking.forex.api.Service</value>
+		</osgi:interfaces>
+		<service-properties>
+		        <!-- define name to distinguish the multiple implementation of Service interface -->
+			<entry key="servuce-name" value="forex"/>
+		</service-properties>
+	</osgi:service>
+```
+
+9. Now open launch.bndrun from the `com.digital.banking.forex.provider` project. In `Run Requirements` view add com.digital.banking.forexrate.provider project. Click on Resolve, it will take some time and will show all the required runtime bundles, click Finish
 
 10. Now you got all the runtime requirements to run ForexRate service, you can click `Run OSGi` to run the framework. If everything is done fine, you would see message `Application context successfully refreshed (OsgiBundleXmlApplicationContext(bundle=com.digital.banking.forexrate.provider, config=osgibundle:/META-INF/spring/*.xml))` in the console.
 
