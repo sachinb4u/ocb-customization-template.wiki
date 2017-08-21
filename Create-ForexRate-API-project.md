@@ -15,4 +15,4 @@
          * `com.digital.banking.forexrate.api.beans`
          * `com.digital.banking.forexrate.api.exception`
 
-5. Project should build automatically and create `com.digital.banking.forexrate.api.jar` in `generated` folder. You can open to see the contents of this bundle.
+5. This API can be used to provide the Forex business layer implementation
