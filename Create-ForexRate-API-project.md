@@ -2,7 +2,7 @@
 
 1. Go to `File > New > Bnd OSGi Project`. This will show dialog to select Project Template
 
-2. Select API project, click next. Give project name as `com.digital.banking.forexrate.api` (any name ending preferably '.api'), click next and Finish.
+2. Select `API Project`, click next. Give project name as `com.digital.banking.forexrate.api` (any name ending preferably '.api'), click next and Finish.
 
 3. This would create project `comm.digital.banking.forexrate.api` in your workspace.
 
