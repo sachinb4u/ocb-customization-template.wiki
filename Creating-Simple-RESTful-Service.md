@@ -1,10 +1,10 @@
-1. We can quickly create simple Products service exposing it as RESTful service
+1. We can quickly create simple Products RESTful service
 
-2. Go to File > New > Bnd OSGi Project. Select RESTful Service Project in OCB banking projects templates
+2. Go to `File > New > Bnd OSGi Project`. Select `RESTful Service Project` in SAP Omni Channel Banking - Templates
 
-3. Click next and give some name to your project. e.g. com.digital.banking.product.service and click Finish.
+3. Click next and give some name to your project. e.g. `com.digital.banking.product.service` and click Finish.
 
-4. It should create com.digital.banking.product.service project in your workspace.
+4. It should create `com.digital.banking.product.service` project in your workspace.
 
 5. This project contains below things.
     * `src` contains `ProductServiceImpl` POJO with `JAX-RS` annotations defining different operations for Product resource
