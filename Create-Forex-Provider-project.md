@@ -53,7 +53,15 @@ Create ForexRate Provider project
 <osgi:reference id="forexBOImpl" interface="com.digital.banking.forex.api.Service" 
                       filter="(service-name=forex)"/>
 ```
- 
+
+12. Now, autowire `forexBOImpl` bean to `ForexServiceImpl` 
+```java
+	@Autowired
+	private Service<FxRate, String> forexBO;
+```
+
+13. Now use forexBO to delegate the calls for business operations. Refer sample ForexServiceImpl change
+
 Now you got all the runtime requirements to run ForexRate service, you can click `Run OSGi` to run the framework. If everything is done fine, you would see message `Application context successfully refreshed (OsgiBundleXmlApplicationContext(bundle=com.digital.banking.forexrate.provider, config=osgibundle:/META-INF/spring/*.xml))` in the console.
 
 11. Now let's try exposing ForexRate RESTful service from `com.digital.banking.forexrate.api` bundle
