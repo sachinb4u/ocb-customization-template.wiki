@@ -13,7 +13,7 @@
 
 3. Run a service using `java -jar forex-service.jar`
 
-4. Check if service is available on [http://localhost:8888/forex/services](http://localhost:8888/forex/services)
+4. Check if service is available on [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes)
 
 
 
