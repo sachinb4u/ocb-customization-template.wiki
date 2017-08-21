@@ -23,3 +23,9 @@ Note the `<ref bean="forexServiceImpl>` and `address="/forexex"` changes
 ```xml
 <context:component-scan base-package="<pkg1>,<pkg2>" />
 ```
+
+6. Now open `launch.bndrun` and resolve to get all runtime dependencies.
+
+7. Click on `Run OSGi` to run the service.
+
+8. Open browser and go to [http://localhost:8888/services/forexes ](http://localhost:8888/services/forexes )to see the service running
