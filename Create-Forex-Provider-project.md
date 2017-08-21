@@ -22,7 +22,7 @@ Create ForexRate Provider project
 
 6. Now implement the `Service` interface in `ForexBOImpl`
 
-7. Provide the implementation for the method. Give type T as `FxRate` and K as `String` and implement all unimplemented methods. You can refer sample implementation at [this link](http://todo-gist-url). 
+7. Provide the implementation for the method. Give type T as `FxRate` and K as `String` and implement all unimplemented methods. You can refer sample implementation at [sample ForexBOImpl link](https://gist.github.com/sachinb4u/067914ae9e7329cf8640b18cbc67bf7b) 
 
 8. Provide the working implementation of the Service API
 
