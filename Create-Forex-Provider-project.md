@@ -66,24 +66,3 @@ Create ForexRate Provider project
 
 15. Click on `Run OSGi` to run the service with all dependencies and go to [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes)
 
-Now you got all the runtime requirements to run ForexRate service, you can click `Run OSGi` to run the framework. If everything is done fine, you would see message `Application context successfully refreshed (OsgiBundleXmlApplicationContext(bundle=com.digital.banking.forexrate.provider, config=osgibundle:/META-INF/spring/*.xml))` in the console.
-
-11. Now let's try exposing ForexRate RESTful service from `com.digital.banking.forexrate.api` bundle
-
-12. Add javax.ws.rs-api dependency in build path by searching in Repository view. Create ForexRateResource class in the package com.digital.banking.forexrate.provider. You can provide the implementation in the class as shown on [this link](http://rest-service-impl-gist). 
-
-13. Make below code changes
-    * Add beans as shown in [this link](http://xml-path) for ForexRateResource, jaxbXmlProvider, jsonProvider, destinationRegistry, cxfServlet
-    * Register cxfServlet as OSGi service to work with HTTP whiteboard
-
-14. Now test if it registers REST service, open launch.bndrun file, add below run requirements, click Resolve and save
-    * org.apache.felix.http.jetty
-    * org.apache.felix.http.whiteboard
-    * org.apache.felix.webconsole
-    * org.apache.felix.http.jetty
-
-15. Run the service clicking Run OSGi in launch.bndrun. Now go to browser and open [http://localhost:8888/system/console](http://localhost:8888/system/console). It will ask for username / password (Default is admin/admin)
-
-16. You would see all the bundles running in framework. Go to `Main > Http Service`, it will show you all the services registerd.
-
-17. You can open the to test your REST WADL [http://localhost:8888/wfsampleservices/forexrateservices?_wadl](http://localhost:8888/wfsampleservices/forexrateservices?_wadl)
