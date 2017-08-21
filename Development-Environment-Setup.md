@@ -11,10 +11,10 @@
 
 ### 2. Gradle Setup
 * Download [Gradle 2.13](https://services.gradle.org/distributions/gradle-2.13-bin.zip) and unzip it to  `~/ocb/softwares/gradle-2.13`
-
 * Set `GRADLE_HOME` to `~/ocb/softwares/gradle-2.13` and add gradle bin directory `%GRADLE_HOME%/bin` to `PATH` variable
+* Run the command `gradle -version`
 
-### 2. Eclipse IDE Setup
+### 3. Eclipse IDE Setup
    * If you are using windows OS, then you can download pre-configured eclipse IDE zip from [this link](https://mdocs.sap.com/mcm/public/v1/open?shr=6TncSddcvA_JPhmtv238rmd4lyuI7MZia7_LOFoZ_A4)
    * Copy and unzip it to location `~/ocb/softwares`
    * Eclipse should be available in `~/ocb/softwares/eclipse-java-oxygen-win`
