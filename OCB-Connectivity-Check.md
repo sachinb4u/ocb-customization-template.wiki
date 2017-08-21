@@ -2,7 +2,7 @@
 
 1. Prerequisite for this step is that you already got OCB `platform-web.war` and you copied bundles and `.cfg`, `keyfile.properies` files  as per the instructions.
 
-2. Go to `services-run` project, open `persistence.bndrun` file
+2. Now, go to `services-run` project, open `persistence.bndrun` file
 
 3. Now click on `Run OSGi` button ( Top-Right corner in `Run` view)
     * If you get error dialog, close it and click on `Run OSGi` button again.
