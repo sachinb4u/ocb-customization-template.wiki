@@ -1,6 +1,6 @@
 1. Create RESTful Service project `com.digital.banking.forex.rest` from OCB Templates - Refer [page](https://github.com/sachinb4u/ocb-customization-template/wiki/Creating-Simple-RESTful-Service)
 
-2. Create new `FxRate` java bean to store ForexRate. Refer [sample FxRate bean here](https://gist.github.com/sachinb4u/a5edfe88ae473efad3dab842cee5a112)
+2. Create new `FxRate` java bean to store Forex Rate. Refer [sample FxRate bean here](https://gist.github.com/sachinb4u/a5edfe88ae473efad3dab842cee5a112)
 
 3. Create new `ForexServiceImpl` class or refactor existing `ProductServiceImpl` class to use FxRate bean
 
