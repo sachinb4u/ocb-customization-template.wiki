@@ -4,7 +4,7 @@
 
 2. Select `API Project`, click next. Give project name as `com.digital.banking.forex.api` (any name ending preferably '.api'), click next and Finish.
 
-3. This would create project `comm.digital.banking.forex.api` in your workspace.
+3. This would create project `com.digital.banking.forex.api` in your workspace.
 
 4. Project contains below resources:
     * General purpose `Service` to provide CRUD operation
