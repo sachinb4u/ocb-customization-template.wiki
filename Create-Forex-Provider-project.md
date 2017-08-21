@@ -35,7 +35,7 @@ Create ForexRate Provider project
 			<value>com.digital.banking.forex.api.Service</value>
 		</osgi:interfaces>
 		<service-properties>
-		        <!-- define name to distinguish the multiple implementation of Service interface -->
+		        <!-- define name to distinguish multiple implementations-->
 			<entry key="servuce-name" value="forex"/>
 		</service-properties>
 	</osgi:service>
