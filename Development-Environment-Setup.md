@@ -9,6 +9,10 @@
   * Set `JAVA_HOME` environment variable and add `%JAVA_HOME%\bin` to your `PATH` variable.
   * Verification - Open command and run `java -version` to see if it's configured properly.
 
+### 2. Gradle Setup
+* Download [Gradle 2.13](https://services.gradle.org/distributions/gradle-2.13-bin.zip) and unzip it to  `~/ocb/softwares/gradle-2.13`
+
+
 ### 2. Eclipse IDE Setup
    * If you are using windows OS, then you can download pre-configured eclipse IDE zip from [this link](https://mdocs.sap.com/mcm/public/v1/open?shr=6TncSddcvA_JPhmtv238rmd4lyuI7MZia7_LOFoZ_A4)
    * Copy and unzip it to location `~/ocb/softwares`
