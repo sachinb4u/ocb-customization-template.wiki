@@ -10,6 +10,7 @@ Follow below links to complete the coding lab
 6. [Create Forex RESTful service](https://github.com/sachinb4u/ocb-customization-template/wiki/Crate-New-Forex-RESTful-Service)
 7. [Create Forex API Project](https://github.com/sachinb4u/ocb-customization-template/wiki/Create-Forex-API-project)
 8. [Create ForexRate Provider project](https://github.com/sachinb4u/ocb-customization-template/wiki/Create-Forex-Provider-project)
+9. [Write Forex Service JUnit testcase](https://github.com/sachinb4u/ocb-customization-template/wiki/Forex-Service-Unit-Test)
 9. Create ForexRate Integration Test project
 10. Export ForexRate service as WAR / Executable JAR
 11. Build ForexRate Docker Image and run Docker container
