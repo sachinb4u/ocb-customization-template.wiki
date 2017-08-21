@@ -6,7 +6,7 @@
 
 4. Add Sample Forex Rates - refer [sample forex rates](https://gist.github.com/sachinb4u/2e31e5e8e40970f504d27063f44f8b0c)
 
-5. If you have created new class for service, then add new `<jaxrs:server>` bean for `ForexServiceImpl`. 
+5. If you have created new class for service, then add new `<jaxrs:server>` bean for `ForexServiceImpl`. Or if existing `ProductServiceImpl` is updated then you can update `<jaxrs:server>` bean accordingly.
 
 ```xml
 	<jaxrs:server id="foreRestService" address="/forexes">
