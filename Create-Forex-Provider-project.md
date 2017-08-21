@@ -26,11 +26,11 @@ Create ForexRate Provider project
 
 8. Provide the working implementation of the Service API
 
-9. //TODO Camel integration demo
+9. //TODO Camel integration demo. You can refer [sample ForexBOImpl](https://gist.github.com/sachinb4u/067914ae9e7329cf8640b18cbc67bf7b)
 
 10. Expose OSGi service for Service interface which can be used by `com.digital.banking.forex.rest project`
 ```java
-	<osgi:service ref="forexBOImpl" interface="com.digital.banking.forex.provider.ForexBOImpl">
+	<osgi:service ref="forexBOImpl">
 		<osgi:interfaces>
 			<value>com.digital.banking.forex.api.Service</value>
 		</osgi:interfaces>
@@ -41,9 +41,19 @@ Create ForexRate Provider project
 	</osgi:service>
 ```
 
-9. Now open launch.bndrun from the `com.digital.banking.forex.provider` project. In `Run Requirements` view add com.digital.banking.forexrate.provider project. Click on Resolve, it will take some time and will show all the required runtime bundles, click Finish
+9. Now open `launch.bndrun` from the `com.digital.banking.forex.provider` project. Click on Resolve, it will take some time and will show all the required runtime bundles, click Finish. Now run it using `Run OSGi`.
 
-10. Now you got all the runtime requirements to run ForexRate service, you can click `Run OSGi` to run the framework. If everything is done fine, you would see message `Application context successfully refreshed (OsgiBundleXmlApplicationContext(bundle=com.digital.banking.forexrate.provider, config=osgibundle:/META-INF/spring/*.xml))` in the console.
+10. You can now see the OSGi console running. You can check if service is registered using below commands
+    * `lb forex` - to list all bundles name containing forex
+    * `inspect capability service <bundle-id>` - where bundle-id is `com.digital.banking.forex.provider` bundle from above result
+
+11. Now let's integrate this OSGi service in Forex REST service. You can open `com.digital.banking.forex.rate` , `bundle-context.xml` and add the osgi reference for Forex BO service.
+```xml
+	<!-- Get Forex BO osgi reference-->
+	<osgi:reference id="forexBOImpl" interface="com.digital.banking.forex.api.Service" filter="(service-name=forex)"/>
+```
+ 
+Now you got all the runtime requirements to run ForexRate service, you can click `Run OSGi` to run the framework. If everything is done fine, you would see message `Application context successfully refreshed (OsgiBundleXmlApplicationContext(bundle=com.digital.banking.forexrate.provider, config=osgibundle:/META-INF/spring/*.xml))` in the console.
 
 11. Now let's try exposing ForexRate RESTful service from `com.digital.banking.forexrate.api` bundle
 
