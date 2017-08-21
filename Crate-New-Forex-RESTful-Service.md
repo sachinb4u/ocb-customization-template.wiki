@@ -2,7 +2,7 @@
 
 2. Create new `FxRate` java bean to store Forex Rate. Refer [sample FxRate bean here](https://gist.github.com/sachinb4u/a5edfe88ae473efad3dab842cee5a112)
 
-3. Create new `ForexServiceImpl` class or refactor existing `ProductServiceImpl` class to use FxRate bean. Refer [sample ForexServiceImpl with BO](https://gist.github.com/sachinb4u/311b3c2837febfd809a3f37cd97f61fb)
+3. Create new `ForexServiceImpl` class or refactor existing `ProductServiceImpl` class to use FxRate bean. 
 
 4. Add Sample Forex Rates - refer [sample forex rates](https://gist.github.com/sachinb4u/2e31e5e8e40970f504d27063f44f8b0c)
 
