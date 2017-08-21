@@ -10,6 +10,6 @@
 
 5. There is `ExamplIntegrationTest` created which actually expect Sevlet to be available with the filter criteria.
 
-6. To run the Integration Test, you can right click on the `ExampleIntegrationTest`, select `Run As > Bnd OSGi Test Launcher` to run the test case
+6. To run the Integration Test, you can right click on the `ExampleIntegrationTest`, select `Run As > Bnd OSGi Test Launcher (JUnit)` to run the test case
 
 7. This will run the testcases with all runtime dependencies and provide you the result.
