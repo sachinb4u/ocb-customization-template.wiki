@@ -4,7 +4,7 @@
 
 3. Create new `ForexServiceImpl` class or refactor existing `ProductServiceImpl` class to use FxRate bean
 
-4. If you have created new class for service, then add new <jax-rs> bean for ForexServiceImpl. 
+4. If you have created new class for service, then add new `<jaxrs:server>` bean for `ForexServiceImpl`. 
 
 ```xml
 	<jaxrs:server id="foreRestService" address="/forexes">
@@ -17,7 +17,7 @@
 		</jaxrs:serviceBeans>
 	</jaxrs:server>
 ```
-     Note the <ref bean="forexServiceImpl> and address="forexex" changes
+Note the `<ref bean="forexServiceImpl>` and `address="/forexex"` changes
 
 5. If you have added new package, you need to add the package in component-scan as show below
 ```xml
