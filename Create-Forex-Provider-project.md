@@ -4,15 +4,15 @@ Create ForexRate Provider project
 
 2. Select Provider project, click next. Give project name as `com.digital.banking.forex.provider` (any name ending preferably '.provider'), click next and Finish.
 
-3. This would create project `com.digital.banking.forex.provider` in your workspace.
+3. Project contains below resources:
+    * `src` contains
+        * `ExampleImpl` java class which can implement the API interface
+    * Spring xml
+        * `resources/META-INF/spring/bundle-context.xml`
 
-4. Project contains below resources:
-    * Spring xmls
-        * /resources/META-INF/spring/bundle-context-osgi.xml
-        * /resources/META-INF/spring/bundle-context.xml
-    * Example POJO
+4. Let's impement the Forex business logic to provide the business layer for forex
 
-5. Rename the Example class with ForexRateServiceImpl
+5. Rename the `ExampleImpl` class with `ForexRateServiceImpl` 
 
 6. Open bnd.bnd Build view and add com.digital.banking.forexrate.api as build dependency.
 
