@@ -2,7 +2,7 @@
 
 > OCB components are highly modular having clear definition of package and service dependencies which provide unique capability to pick any module/service and just by a click get the required dependencies to run the service as a independent deployment module
 >
-> Out of the box multiple deployment options of `Executable JAR, WAR, Docker Container`
+> Out of the box multiple deployment options available like `Executable JAR, WAR, Docker Container`
 
 1. Let's try this out this option to find deployable unit for any module with all required dependencies
 
