@@ -1,7 +1,9 @@
 >### Software Prerequisites
 >   1. JDK 1.8
->   2. Eclipse IDE with Bndtools and Docker Editor plugin
->   3. Gradle
+>   2. Gradle   
+>   3. Eclipse IDE with Bndtools and Docker Editor plugin
+>   4. Apache Tomcat
+
 
 ### 1. JDK Setup
   * If JDK 8 is not installed on your machine, you can [Download SAP JVM 8](https://tools.hana.ondemand.com/#cloud) as per your OS environment
@@ -32,5 +34,5 @@
 >     * [Docker Editor 1.0.0](https://marketplace.eclipse.org/content/docker-editor?mpc=true&mpc_state=)
 
 ### 4. Apache Tomcat
-* Download [Tomcat](http://mirrors.gigenet.com/apache/tomcat/tomcat-8/v8.5.20/bin/apache-tomcat-8.5.20.zip)
+* Download [Tomcat 8.5.20](http://mirrors.gigenet.com/apache/tomcat/tomcat-8/v8.5.20/bin/apache-tomcat-8.5.20.zip)
 * Unzip and copy Database drivers from `cnf/db-drivers` to Tomcat lib directory
