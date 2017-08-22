@@ -49,3 +49,4 @@ First rename `launch.bndrun` in `con.digital.banking.forex.rest` project to `for
 REPOSITORY                                         TAG                 IMAGE ID            CREATED             SIZE
 ocb/forex                                          latest              6a34e535a0d6        About an hour ago   308MB
 ```
+6. Now run docker container with command `docker run -p 8787:8888 ocb/forex`. This would provide forex service on url [http://localhost:8787/services/forexes](http://localhost:8787/services/forexes)
