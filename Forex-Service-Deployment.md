@@ -1,35 +1,38 @@
-## Forex Service Deployment
+> OCB provides capability to export any bndrun as 
+>    * Executable JAR
+>    * WAR
+>    * Docker Image
+>
+> There are no extra coding efforts that you need to make to support these deployment options. This comes out of the box from OCB
 
-1. Forex service deployment can be deployed in difference ways.
+Let's see how we can use these deployment options for Forex Service.
+
+First rename `launch.bndrun` in `con.digital.banking.forex.rest` project to `forex.bndrun`. All export options use `bnrun` filename to export it as JAR, WAR, DockerImage
 
 ## Deploy Forex Service as Executable JAR
-1. Go to launch.bndrun and try running server using `Run OSGi` to check if it works fine.
-   * Now click `Export`, 
-   * select `Executable JAR`
-   * Export to JAR `C:\temp\forex-service.jar`
-   * Click Finish
+1. Open `forex.bndrun` in Eclipse IDE and try running it by clicking `Run OSGi` to check if it works fine.
+   * 
+2. Now click `Export` then select `Executable JAR` and Export to JAR `C:\temp\forex-service.jar`
 
-2. Browse to C:\temp. Open commandline from this folder
+3. Open command and go to `C:\temp` from this folder and run a service using `java -jar forex-service.jar`
 
-3. Run a service using `java -jar forex-service.jar`
-
-4. Check if service is available on [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes)
+4. Now open browser and visit [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes).
 
 ## Deploy Forex Service as WAR
 
 1. Open command line and browse to `com.digital.banking.forex.rest`. 
 
-2. Run the commands gradle tasks, you should see all the tasks available. There is exportwar.<bndrun> file.
+2. Run the commands `gradle tasks`, you should see all the tasks available. There is exportwar.<bndrun> file.
 
-3. Run exportwar.launch to export a war, this will export a WAR in `com.digital.banking.forex.rest/generated/distributions/war/launch.war`
+3. Run exportwar.forex to export a forex.war, this will export a WAR in `com.digital.banking.forex.rest/generated/distributions/war/forex.war`
 
-4. Rename launch.war to forex.war and copy to tomcat webapps/
+4. Copy `forex.war` to tomcat `webapps` folder
 
-5. Copy database drivers from `cnf/db-drivers` to tomcat lib folder.
+5. Copy database drivers jars from `cnf/db-drivers` to tomcat lib folder.
 
 6. Now run the tomcat server.
 
-7. Check if forex.war is deployed successfully and verify if service is available on [http://localhost:8080/services/forexes](http://localhost:8080/services/forexes) 
+7. Check if forex.war is deployed successfully and browse to [http://localhost:8080/services/forexes](http://localhost:8080/services/forexes)
 
 ## Deploy Forex Service as Docker Container
 
