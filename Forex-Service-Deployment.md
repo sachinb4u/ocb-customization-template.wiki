@@ -42,4 +42,10 @@ First rename `launch.bndrun` in `con.digital.banking.forex.rest` project to `for
 
 3. For every bndrun file `exportdockerimage` gradle task is provided. For forex, let's rename `launch.bndrun` file to `forex.bndrun` to create forex Docker Image
 
-4. `expordokcerimage` task exports service to ocb/<bndrun-name>:latest image tag.
+4. `expordokcerimage.forex` task exports service to `ocb/forex:latest` image tag.
+
+5. Check if Docker Image has been built by running `docker images` and it should show like this
+```
+REPOSITORY                                         TAG                 IMAGE ID            CREATED             SIZE
+ocb/forex                                          latest              6a34e535a0d6        About an hour ago   308MB
+```
