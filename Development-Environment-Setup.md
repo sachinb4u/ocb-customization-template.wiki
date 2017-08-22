@@ -1,6 +1,7 @@
 >### Software Prerequisites
 >   1. JDK 1.8
 >   2. Eclipse IDE with Bndtools and Docker Editor plugin
+>   3. Gradle
 
 ### 1. JDK Setup
   * If JDK 8 is not installed on your machine, you can [Download SAP JVM 8](https://tools.hana.ondemand.com/#cloud) as per your OS environment
