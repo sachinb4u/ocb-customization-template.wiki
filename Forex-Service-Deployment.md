@@ -33,6 +33,10 @@
 
 ## Deploy Forex Service as Docker Container
 
-1. For every bndrun file `exportdockerimage` gradle task is provided. For forex, let's rename `launch.bndrun` file to `forex.bndrun` to create forex Docker Image
+1. Open command line and browse to `com.digital.banking.forex.rest`
 
-2. `expordokcerimage` task exports service to ocb/<bndrun-name>:latest image tag.
+2. For this exercise, you need to have docker installed on your machine. you can quickly check the if you have docker properly installed on you machine by running command `docker run hello-world`
+
+3. For every bndrun file `exportdockerimage` gradle task is provided. For forex, let's rename `launch.bndrun` file to `forex.bndrun` to create forex Docker Image
+
+4. `expordokcerimage` task exports service to ocb/<bndrun-name>:latest image tag.
