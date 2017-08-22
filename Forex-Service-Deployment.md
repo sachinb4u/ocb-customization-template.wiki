@@ -31,3 +31,8 @@
 
 7. Check if forex.war is deployed successfully and verify if service is available on [http://localhost:8080/services/forexes](http://localhost:8080/services/forexes) 
 
+## Deploy Forex Service as Docker Container
+
+1. For every bndrun file `exportdockerimage` gradle task is provided. For forex, let's rename `launch.bndrun` file to `forex.bndrun` to create forex Docker Image
+
+2. `expordokcerimage` task exports service to ocb/<bndrun-name>:latest image tag.
