@@ -45,6 +45,7 @@
 		javax.servlet;version=3.0,\
 		javax.ws.rs-api,\
 		org.apache.cxf.cxf-rt-frontend-jaxrs,\
+                org.apache.cxf.cxf-api;version=2.7,\
 		com.fasterxml.jackson.jaxrs.jackson-jaxrs-json-provider;version=2.7,\
 		com.digital.banking.forex.api;version=latest
 ```
