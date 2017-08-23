@@ -34,3 +34,15 @@ Let's see how we can integrate OCB service running independently to newly create
 ```
 
 6. Now resolve the bndrun and run it.
+
+7. Browser to [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes), it should return unauthorized response
+
+8. Now login to OCB using url
+```
+GET http://localhost:8080/security/odata/ns/authenticationservice/SecureUsers?action=init 
+Accept:application/json
+Content-Type:application/json
+```
+Response - should contain tokenkey with other details.
+
+9. Now again hit the same [http://localhost:8888/services/forexes](http://localhost:8888/services/forexes)
