@@ -14,3 +14,4 @@ Follow below links to complete the coding lab
 9. [Create Forex Integration Test Project](https://github.com/sachinb4u/ocb-customization-template/wiki/Create-Forex-Integration-Test-Project)
 10. [Forex Service Deployment](https://github.com/sachinb4u/ocb-customization-template/wiki/Forex-Service-Deployment)
 11. [OCB A la carte services](https://github.com/sachinb4u/ocb-customization-template/wiki/OCB-A-la-carte-Services)
+12. [Forex Service consuming Security Service](https://github.com/sachinb4u/ocb-customization-template/wiki/Forex-Service-consuming-Security-Service)
