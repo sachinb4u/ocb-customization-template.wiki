@@ -39,7 +39,8 @@ Let's see how we can integrate OCB service running independently to newly create
 
 8. Now login to OCB using url
 ```
-GET http://localhost:8080/security/odata/ns/authenticationservice/SecureUsers?action=init 
+GET http://localhost:8080/security/odata/ns/authenticationservice/SecureUsers?action=init
+
 Accept:application/json
 Content-Type:application/json
 ```
